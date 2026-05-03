@@ -25,4 +25,4 @@ Site publicado via GitHub Pages em: [https://tchikkenlittle.github.io/aperture-l
 
 ## 📸 Créditos das Imagens
 Todas as imagens são de uso gratuito (Unsplash) e foram escolhidas para
-representar o portfólio de um fotógrafo de produtos de tecnologia e eletrônicos.
+representar o portfólio de um fotógrafo de produtos de tecnologia e eletrônicos.# 05.aperture-lab
